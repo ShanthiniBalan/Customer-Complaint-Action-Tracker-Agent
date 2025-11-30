@@ -133,12 +133,3 @@ MIT License — free for commercial and academic use.
 ⭐ If you like this project, please give the repository a star!
 
 ---
-
-If you'd like, I can also generate for your GitHub repo:
-
-🔹 Project banner image  
-🔹 Badges (build / license / stars / Python version)  
-🔹 Auto-generated tags & SEO keywords  
-🔹 Full description for GitHub Releases page  
-
-Just say **“Generate GitHub assets”** 🚀
