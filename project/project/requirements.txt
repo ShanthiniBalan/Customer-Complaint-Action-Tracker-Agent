@@ -1,0 +1,2 @@
+# Minimal requirements for the demo project.
+# These are indicative and can be adjusted as needed.
